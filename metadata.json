@@ -1,0 +1,8 @@
+{
+  "name": "Trust Meet",
+  "description": "A Gen-Z style dating and chat app focused on safety, fun, and genuine connections. Features matching, chat, video call UI, and AI-powered safety tips.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
